@@ -101,3 +101,7 @@ cmake-build-*/
 .env
 _bld*/
 docker-compose.override.yml
+# externpro
+.env
+_bld*/
+docker-compose.override.yml
