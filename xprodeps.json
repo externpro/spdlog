@@ -1,0 +1,15 @@
+{
+  "format_version": 1,
+  "catalog": "externpro/spdlog",
+  "pins_sha256": "61c6ed1c1ff9af63f23fc0c2539387f9beee2adf0c90b0fd9e1d1bbe99793040",
+  "aliases": {"BZip2": "bzip2", "Boost": "boost", "CURL": "curl", "Ceres": "ceres-solver", "EXPAT": "libexpat", "Eigen3": "eigen", "GEOS": "geos", "GLEW": "glew", "GTest": "googletest", "HDF5": "hdf5", "Jasper": "jasper", "LibSSH2": "libssh2", "Libssh2": "libssh2", "Lua": "lua", "OpenSSL": "openssl", "Patch": "patch", "Protobuf": "protobuf", "ZLIB": "zlib", "wx": "wxWidgets", "wxwidgets": "wxWidgets"},
+  "nodes": {
+    "spdlog": {"repo": "github.com/externpro/spdlog", "tag": "xpv1.17.0.6", "manifest_sha256": "f7aa365d324f4d35ff5e56f6f5ea4ff6e00e1f2d571a79f7e6f5f9fa32fa0333", "origin": "catalog", "desc": "Fast C++ logging library", "license": "[MIT](https://github.com/gabime/spdlog?tab=License-1-ov-file 'MIT License')", "web": "https://github.com/gabime/spdlog/wiki", "upstream": "github.com/gabime/spdlog", "xpdiff": "patch", "base": "v1.17.0"},
+    "Threads": {"repo": "github.com/externpro/Threads", "tag": "xpv1.0.4", "manifest_sha256": "0b2958ff43e4e370713bdf46c76cba4c5a295b47629945a776e0b5aabb837043", "origin": "catalog", "desc": "Finds and determines the thread library of the system for multithreading support", "license": "[LGPL-2.1-or-later](https://spdx.org/licenses/LGPL-2.1-or-later.html 'GNU Lesser General Public License v2.1 or later')", "web": "https://cmake.org/cmake/help/latest/module/FindThreads.html", "xpdiff": "bin", "base": "v0"},
+    "fmt": {"repo": "github.com/externpro/fmt", "tag": "xpv12.1.0.6", "manifest_sha256": "f4d136d1386d2564adcdbb471a5963ba1f421025e02982ebe22a8fefb099862b", "origin": "catalog", "desc": "A modern formatting library", "license": "[MIT](https://github.com/fmtlib/fmt?tab=MIT-1-ov-file#readme 'MIT License')", "web": "https://fmt.dev/", "upstream": "github.com/fmtlib/fmt", "xpdiff": "patch", "base": "12.1.0"}
+  },
+  "edges": [
+    {"dependent": "spdlog", "dependency": "Threads", "kind": "dep", "expected": {"repo": "github.com/externpro/Threads", "tag": "xpv1.0.4", "manifest_sha256": "0b2958ff43e4e370713bdf46c76cba4c5a295b47629945a776e0b5aabb837043"}, "mismatch": false},
+    {"dependent": "spdlog", "dependency": "fmt", "kind": "dep", "expected": {"repo": "github.com/externpro/fmt", "tag": "xpv12.1.0.6", "manifest_sha256": "f4d136d1386d2564adcdbb471a5963ba1f421025e02982ebe22a8fefb099862b"}, "mismatch": false}
+  ]
+}
